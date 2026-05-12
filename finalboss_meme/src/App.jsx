@@ -18,6 +18,7 @@ function App() {
         <div>
           <h1>Tôi là Phạm Gia Huy</h1>
           <p>
+            Anh là một người yêu thích công nghệ và muốn trở thành một lập trình viên chuyên nghiệp.
             Edit <code>src/App.jsx</code> and save to test <code>HMR</code>
           </p>
         </div>
